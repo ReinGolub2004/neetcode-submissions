@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-My accepted LeetCode solutions (Python 3), latest accepted submission for each problem.
+My accepted LeetCode solutions, latest accepted submission for each problem. Python 3, plus C++ (`.cpp`) for problems from my C++ practice track.
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -13,6 +13,7 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [0019-remove-nth-node-from-end-of-list.py](0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [0020-valid-parentheses.py](0020-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | [0021-merge-two-sorted-lists.py](0021-merge-two-sorted-lists.py) |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | [0022-generate-parentheses.py](0022-generate-parentheses.py) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | [0033-search-in-rotated-sorted-array.py](0033-search-in-rotated-sorted-array.py) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | [0034-find-first-and-last-position-of-element-in-sorted-array.py](0034-find-first-and-last-position-of-element-in-sorted-array.py) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | [0036-valid-sudoku.py](0036-valid-sudoku.py) |
@@ -24,6 +25,7 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | [0054-spiral-matrix.py](0054-spiral-matrix.py) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | [0055-jump-game.py](0055-jump-game.py) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | [0056-merge-intervals.py](0056-merge-intervals.py) |
+| 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | [0057-insert-interval.py](0057-insert-interval.py) |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | [0062-unique-paths.py](0062-unique-paths.py) |
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [0064-minimum-path-sum.py](0064-minimum-path-sum.py) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | [0070-climbing-stairs.py](0070-climbing-stairs.py) |
@@ -31,6 +33,7 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [0078-subsets.py](0078-subsets.py) |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | [0079-word-search.py](0079-word-search.py) |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | [0084-largest-rectangle-in-histogram.py](0084-largest-rectangle-in-histogram.py) |
+| 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | [0090-subsets-ii.py](0090-subsets-ii.py) |
 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | [0091-decode-ways.py](0091-decode-ways.py) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | [0098-validate-binary-search-tree.py](0098-validate-binary-search-tree.py) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | [0100-same-tree.py](0100-same-tree.py) |
@@ -59,9 +62,11 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | [0207-course-schedule.py](0207-course-schedule.py) |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | [0208-implement-trie-prefix-tree.py](0208-implement-trie-prefix-tree.py) |
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | [0210-course-schedule-ii.py](0210-course-schedule-ii.py) |
+| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | [0213-house-robber-ii.py](0213-house-robber-ii.py) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [0215-kth-largest-element-in-an-array.py](0215-kth-largest-element-in-an-array.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [0217-contains-duplicate.py](0217-contains-duplicate.py) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | [0219-contains-duplicate-ii.py](0219-contains-duplicate-ii.py) |
+| 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | [0230-kth-smallest-element-in-a-bst.py](0230-kth-smallest-element-in-a-bst.py) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [0236-lowest-common-ancestor-of-a-binary-tree.py](0236-lowest-common-ancestor-of-a-binary-tree.py) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [0238-product-of-array-except-self.py](0238-product-of-array-except-self.py) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | [0240-search-a-2d-matrix-ii.py](0240-search-a-2d-matrix-ii.py) |
@@ -69,7 +74,9 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [0268-missing-number.py](0268-missing-number.py) |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | [0300-longest-increasing-subsequence.py](0300-longest-increasing-subsequence.py) |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | [0322-coin-change.py](0322-coin-change.py) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [0344-reverse-string.cpp](0344-reverse-string.cpp) (C++) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [0347-top-k-frequent-elements.py](0347-top-k-frequent-elements.py) |
+| 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | [0387-first-unique-character-in-a-string.cpp](0387-first-unique-character-in-a-string.cpp) (C++) |
 | 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium | [0394-decode-string.py](0394-decode-string.py) |
 | 399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | [0399-evaluate-division.py](0399-evaluate-division.py) |
 | 402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | Medium | [0402-remove-k-digits.py](0402-remove-k-digits.py) |
@@ -78,6 +85,7 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [0435-non-overlapping-intervals.py](0435-non-overlapping-intervals.py) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | [0438-find-all-anagrams-in-a-string.py](0438-find-all-anagrams-in-a-string.py) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [0448-find-all-numbers-disappeared-in-an-array.py](0448-find-all-numbers-disappeared-in-an-array.py) |
+| 456 | [132 Pattern](https://leetcode.com/problems/132-pattern/) | Medium | [0456-132-pattern.py](0456-132-pattern.py) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | [0496-next-greater-element-i.py](0496-next-greater-element-i.py) |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | [0503-next-greater-element-ii.py](0503-next-greater-element-ii.py) |
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | [0540-single-element-in-a-sorted-array.py](0540-single-element-in-a-sorted-array.py) |
@@ -88,6 +96,7 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | [0572-subtree-of-another-tree.py](0572-subtree-of-another-tree.py) |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | [0621-task-scheduler.py](0621-task-scheduler.py) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [0643-maximum-average-subarray-i.py](0643-maximum-average-subarray-i.py) |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | [0647-palindromic-substrings.py](0647-palindromic-substrings.py) |
 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | [0692-top-k-frequent-words.py](0692-top-k-frequent-words.py) |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | [0695-max-area-of-island.py](0695-max-area-of-island.py) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [0704-binary-search.py](0704-binary-search.py) |
@@ -98,6 +107,7 @@ My accepted LeetCode solutions (Python 3), latest accepted submission for each p
 | 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | [0743-network-delay-time.py](0743-network-delay-time.py) |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | [0746-min-cost-climbing-stairs.py](0746-min-cost-climbing-stairs.py) |
 | 752 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Medium | [0752-open-the-lock.py](0752-open-the-lock.py) |
+| 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | [0763-partition-labels.py](0763-partition-labels.py) |
 | 767 | [Reorganize String](https://leetcode.com/problems/reorganize-string/) | Medium | [0767-reorganize-string.py](0767-reorganize-string.py) |
 | 785 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | Medium | [0785-is-graph-bipartite.py](0785-is-graph-bipartite.py) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Medium | [0841-keys-and-rooms.py](0841-keys-and-rooms.py) |
