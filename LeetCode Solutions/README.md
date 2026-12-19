@@ -62,6 +62,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | [0207-course-schedule.py](0207-course-schedule.py) |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | [0208-implement-trie-prefix-tree.py](0208-implement-trie-prefix-tree.py) |
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | [0210-course-schedule-ii.py](0210-course-schedule-ii.py) |
+| 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | [0211-design-add-and-search-words-data-structure.py](0211-design-add-and-search-words-data-structure.py) |
 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | [0213-house-robber-ii.py](0213-house-robber-ii.py) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [0215-kth-largest-element-in-an-array.py](0215-kth-largest-element-in-an-array.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [0217-contains-duplicate.py](0217-contains-duplicate.py) |
@@ -71,9 +72,11 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [0238-product-of-array-except-self.py](0238-product-of-array-except-self.py) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | [0240-search-a-2d-matrix-ii.py](0240-search-a-2d-matrix-ii.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [0242-valid-anagram.py](0242-valid-anagram.py) |
+| 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | Medium | [0261-graph-valid-tree.py](0261-graph-valid-tree.py) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [0268-missing-number.py](0268-missing-number.py) |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | [0300-longest-increasing-subsequence.py](0300-longest-increasing-subsequence.py) |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | [0322-coin-change.py](0322-coin-change.py) |
+| 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | Medium | [0323-number-of-connected-components-in-an-undirected-graph.py](0323-number-of-connected-components-in-an-undirected-graph.py) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [0344-reverse-string.cpp](0344-reverse-string.cpp) (C++) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [0347-top-k-frequent-elements.py](0347-top-k-frequent-elements.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | [0387-first-unique-character-in-a-string.cpp](0387-first-unique-character-in-a-string.cpp) (C++) |
@@ -97,6 +100,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | [0621-task-scheduler.py](0621-task-scheduler.py) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [0643-maximum-average-subarray-i.py](0643-maximum-average-subarray-i.py) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | [0647-palindromic-substrings.py](0647-palindromic-substrings.py) |
+| 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | [0684-redundant-connection.py](0684-redundant-connection.py) |
 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | [0692-top-k-frequent-words.py](0692-top-k-frequent-words.py) |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | [0695-max-area-of-island.py](0695-max-area-of-island.py) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [0704-binary-search.py](0704-binary-search.py) |
