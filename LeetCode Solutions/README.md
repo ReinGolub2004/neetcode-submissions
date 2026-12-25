@@ -43,6 +43,8 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | [0098-validate-binary-search-tree.py](0098-validate-binary-search-tree.py) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | [0100-same-tree.py](0100-same-tree.py) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | [0102-binary-tree-level-order-traversal.py](0102-binary-tree-level-order-traversal.py) |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | [0105-construct-binary-tree-from-preorder-and-inorder-traversal.py](0105-construct-binary-tree-from-preorder-and-inorder-traversal.py) |
+| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | [0106-construct-binary-tree-from-inorder-and-postorder-traversal.py](0106-construct-binary-tree-from-inorder-and-postorder-traversal.py) |
 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | [0110-balanced-binary-tree.py](0110-balanced-binary-tree.py) |
 | 112 | [Path Sum](https://leetcode.com/problems/path-sum/) | Easy | [0112-path-sum.py](0112-path-sum.py) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | [0121-best-time-to-buy-and-sell-stock.py](0121-best-time-to-buy-and-sell-stock.py) |
@@ -142,6 +144,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | [1046-last-stone-weight.py](1046-last-stone-weight.py) |
 | 1091 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium | [1091-shortest-path-in-binary-matrix.py](1091-shortest-path-in-binary-matrix.py) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | [1094-car-pooling.py](1094-car-pooling.py) |
+| 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | [1143-longest-common-subsequence.py](1143-longest-common-subsequence.py) · [notes + trace](1143-longest-common-subsequence.md) |
 | 1162 | [As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | Medium | [1162-as-far-from-land-as-possible.py](1162-as-far-from-land-as-possible.py) |
 | 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | Easy | [1200-minimum-absolute-difference.py](1200-minimum-absolute-difference.py) |
 | 1249 | [Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | Medium | [1249-minimum-remove-to-make-valid-parentheses.py](1249-minimum-remove-to-make-valid-parentheses.py) |
@@ -153,6 +156,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Medium | [1482-minimum-number-of-days-to-make-m-bouquets.py](1482-minimum-number-of-days-to-make-m-bouquets.py) |
 | 1552 | [Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/) | Medium | [1552-magnetic-force-between-two-balls.py](1552-magnetic-force-between-two-balls.py) |
 | 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | [1631-path-with-minimum-effort.py](1631-path-with-minimum-effort.py) |
+| 1834 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) | Medium | [1834-single-threaded-cpu.py](1834-single-threaded-cpu.py) |
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Easy | [1876-substrings-of-size-three-with-distinct-characters.py](1876-substrings-of-size-three-with-distinct-characters.py) |
 | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | [1899-merge-triplets-to-form-target-triplet.py](1899-merge-triplets-to-form-target-triplet.py) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | [1929-concatenation-of-array.py](1929-concatenation-of-array.py) |
