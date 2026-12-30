@@ -33,6 +33,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | [0062-unique-paths.py](0062-unique-paths.py) |
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [0064-minimum-path-sum.py](0064-minimum-path-sum.py) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | [0070-climbing-stairs.py](0070-climbing-stairs.py) |
+| 71 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | [0071-simplify-path.py](0071-simplify-path.py) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | [0074-search-a-2d-matrix.py](0074-search-a-2d-matrix.py) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [0078-subsets.py](0078-subsets.py) |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | [0079-word-search.py](0079-word-search.py) |
@@ -76,6 +77,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [0215-kth-largest-element-in-an-array.py](0215-kth-largest-element-in-an-array.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [0217-contains-duplicate.py](0217-contains-duplicate.py) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | [0219-contains-duplicate-ii.py](0219-contains-duplicate-ii.py) |
+| 227 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | [0227-basic-calculator-ii.py](0227-basic-calculator-ii.py) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | [0230-kth-smallest-element-in-a-bst.py](0230-kth-smallest-element-in-a-bst.py) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [0236-lowest-common-ancestor-of-a-binary-tree.py](0236-lowest-common-ancestor-of-a-binary-tree.py) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [0238-product-of-array-except-self.py](0238-product-of-array-except-self.py) |
@@ -86,8 +88,10 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | [0300-longest-increasing-subsequence.py](0300-longest-increasing-subsequence.py) |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | [0322-coin-change.py](0322-coin-change.py) |
 | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | Medium | [0323-number-of-connected-components-in-an-undirected-graph.py](0323-number-of-connected-components-in-an-undirected-graph.py) |
+| 334 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | [0334-increasing-triplet-subsequence.py](0334-increasing-triplet-subsequence.py) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [0344-reverse-string.cpp](0344-reverse-string.cpp) (C++) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [0347-top-k-frequent-elements.py](0347-top-k-frequent-elements.py) |
+| 380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | [0380-insert-delete-getrandom-o1.py](0380-insert-delete-getrandom-o1.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | [0387-first-unique-character-in-a-string.cpp](0387-first-unique-character-in-a-string.cpp) (C++) |
 | 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium | [0394-decode-string.py](0394-decode-string.py) |
 | 399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | [0399-evaluate-division.py](0399-evaluate-division.py) |
@@ -98,6 +102,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [0435-non-overlapping-intervals.py](0435-non-overlapping-intervals.py) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | [0438-find-all-anagrams-in-a-string.py](0438-find-all-anagrams-in-a-string.py) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [0448-find-all-numbers-disappeared-in-an-array.py](0448-find-all-numbers-disappeared-in-an-array.py) |
+| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | [0452-minimum-number-of-arrows-to-burst-balloons.py](0452-minimum-number-of-arrows-to-burst-balloons.py) |
 | 456 | [132 Pattern](https://leetcode.com/problems/132-pattern/) | Medium | [0456-132-pattern.py](0456-132-pattern.py) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | [0496-next-greater-element-i.py](0496-next-greater-element-i.py) |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | [0503-next-greater-element-ii.py](0503-next-greater-element-ii.py) |
@@ -107,6 +112,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [0547-number-of-provinces.py](0547-number-of-provinces.py) |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | [0567-permutation-in-string.py](0567-permutation-in-string.py) |
 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | [0572-subtree-of-another-tree.py](0572-subtree-of-another-tree.py) |
+| 609 | [Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/) | Medium | [0609-find-duplicate-file-in-system.py](0609-find-duplicate-file-in-system.py) |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | [0621-task-scheduler.py](0621-task-scheduler.py) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [0643-maximum-average-subarray-i.py](0643-maximum-average-subarray-i.py) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | [0647-palindromic-substrings.py](0647-palindromic-substrings.py) |
@@ -119,6 +125,7 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | [0733-flood-fill.py](0733-flood-fill.py) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | [0735-asteroid-collision.py](0735-asteroid-collision.py) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [0739-daily-temperatures.py](0739-daily-temperatures.py) |
+| 740 | [Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | Medium | [0740-delete-and-earn.py](0740-delete-and-earn.py) |
 | 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | [0743-network-delay-time.py](0743-network-delay-time.py) |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | [0746-min-cost-climbing-stairs.py](0746-min-cost-climbing-stairs.py) |
 | 752 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Medium | [0752-open-the-lock.py](0752-open-the-lock.py) |
@@ -152,14 +159,22 @@ My accepted LeetCode solutions, latest accepted submission for each problem. Pyt
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | [1365-how-many-numbers-are-smaller-than-the-current-number.py](1365-how-many-numbers-are-smaller-than-the-current-number.py) |
 | 1448 | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | Medium | [1448-count-good-nodes-in-binary-tree.py](1448-count-good-nodes-in-binary-tree.py) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium | [1456-maximum-number-of-vowels-in-a-substring-of-given-length.py](1456-maximum-number-of-vowels-in-a-substring-of-given-length.py) |
+| 1465 | [Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/) | Medium | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts.py](1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts.py) |
 | 1472 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | Medium | [1472-design-browser-history.py](1472-design-browser-history.py) |
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Medium | [1482-minimum-number-of-days-to-make-m-bouquets.py](1482-minimum-number-of-days-to-make-m-bouquets.py) |
 | 1552 | [Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/) | Medium | [1552-magnetic-force-between-two-balls.py](1552-magnetic-force-between-two-balls.py) |
 | 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | [1631-path-with-minimum-effort.py](1631-path-with-minimum-effort.py) |
+| 1647 | [Minimum Deletions to Make Character Frequencies Unique](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | Medium | [1647-minimum-deletions-to-make-character-frequencies-unique.py](1647-minimum-deletions-to-make-character-frequencies-unique.py) |
 | 1834 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) | Medium | [1834-single-threaded-cpu.py](1834-single-threaded-cpu.py) |
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Easy | [1876-substrings-of-size-three-with-distinct-characters.py](1876-substrings-of-size-three-with-distinct-characters.py) |
 | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | [1899-merge-triplets-to-form-target-triplet.py](1899-merge-triplets-to-form-target-triplet.py) |
+| 1926 | [Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Medium | [1926-nearest-exit-from-entrance-in-maze.py](1926-nearest-exit-from-entrance-in-maze.py) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | [1929-concatenation-of-array.py](1929-concatenation-of-array.py) |
+| 2110 | [Number of Smooth Descent Periods of a Stock](https://leetcode.com/problems/number-of-smooth-descent-periods-of-a-stock/) | Medium | [2110-number-of-smooth-descent-periods-of-a-stock.py](2110-number-of-smooth-descent-periods-of-a-stock.py) |
 | 2226 | [Maximum Candies Allocated to K Children](https://leetcode.com/problems/maximum-candies-allocated-to-k-children/) | Medium | [2226-maximum-candies-allocated-to-k-children.py](2226-maximum-candies-allocated-to-k-children.py) |
+| 2270 | [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array/) | Medium | [2270-number-of-ways-to-split-array.py](2270-number-of-ways-to-split-array.py) |
 | 2300 | [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | [2300-successful-pairs-of-spells-and-potions.py](2300-successful-pairs-of-spells-and-potions.py) |
 | 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy | [2379-minimum-recolors-to-get-k-consecutive-black-blocks.py](2379-minimum-recolors-to-get-k-consecutive-black-blocks.py) |
+| 2406 | [Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/) | Medium | [2406-divide-intervals-into-minimum-number-of-groups.py](2406-divide-intervals-into-minimum-number-of-groups.py) |
+| 2410 | [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) | Medium | [2410-maximum-matching-of-players-with-trainers.py](2410-maximum-matching-of-players-with-trainers.py) |
+| 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | Medium | [2747-count-zero-request-servers.py](2747-count-zero-request-servers.py) |
